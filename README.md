@@ -24,14 +24,14 @@ Run this when you are done with your coding session, or when life hits you with 
 ```bash
 git clone [https://github.com/Joshua-HsinYa-Lin/mamba-out.git](https://github.com/YOUR_USERNAME/mamba-out.git)
 cd mamba-out
-
+```
 ### 2. Add Audio
 Place your mp3 file named theme.mp3 in this directory. (Note: Audio not included due to copyright. Search up and download "See you again")
 
 ### 3. Compile
 ```bash
 make bryant
-
+```
 ### 4. Configure Bash
 Add the following function to your ~/.bashrc (or ~/.zshrc).
 ```bash
@@ -49,8 +49,9 @@ mamba() {
         echo "Pass the ball! (Usage: mamba out)"
     fi
 }
-
+```
 ### 5. Reload and Execute
 ```bash
 source ~/.bashrc
 mamba out
+```
